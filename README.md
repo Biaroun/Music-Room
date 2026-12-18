@@ -307,7 +307,7 @@ Voir [CONTRIBUTING.md](CONTRIBUTING.md) pour les conventions de branches, de com
 | | |
 |---|---|
 | **Bilal Aroun** | [@Biaroun](https://github.com/Biaroun) |
-| **Thomas Benelgorch** | [@Neo677](https://github.com/Neo677) |
+[@Neo677](https://github.com/Neo677) |
 
 ---
 
